@@ -2,7 +2,7 @@
 
 🎓 Estudante de Sistemas de Informação  
 💻 Desenvolvedor em formação  
-☕ Java | Spring Boot | SQL | JavaFX
+☕ Java | Spring Boot | SQL | JavaFX | Angular
 
 Atualmente estou focado em desenvolvimento backend com Java e
 na construção de aplicações desktop e APIs REST.
